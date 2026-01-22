@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Employee Management System</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+
+<body>
+
+  <h1>Employee Management System</h1>
+
+  <div class="container">
+
+    <!-- Search -->
+    <input
+      type="text"
+      id="search"
+      placeholder="Search by name / email / role"
+      onkeyup="searchEmployee()"
+      class="search"
+    />
+
+    <!-- Form -->
+    <div class="form">
+      <input id="name" placeholder="Employee Name" />
+      <input id="email" placeholder="Email" />
+      <input id="role" placeholder="Role" />
+      <input id="salary" placeholder="Salary" />
+
+      <button type="button" onclick="saveEmployee()">
+        Save Employee
+      </button>
+    </div>
+
+    <!-- Employee List -->
+    <ul id="list"></ul>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
